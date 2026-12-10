@@ -1,0 +1,7 @@
+<resources>
+    <!-- Só o tema da janela (fundo creme enquanto o Compose carrega). Todo o resto é Compose. -->
+    <style name="Theme.EstanteParcial" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fundo_creme</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

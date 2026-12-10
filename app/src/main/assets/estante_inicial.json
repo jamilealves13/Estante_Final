@@ -1,0 +1,10 @@
+[
+  { "id": 1, "titulo": "Duna", "autor": "Frank Herbert", "genero": "Ficção Científica", "ano": 1965, "paginas": 680, "status": "LIDO", "nota": 5 },
+  { "id": 2, "titulo": "1984", "autor": "George Orwell", "genero": "Distopia", "ano": 1949, "paginas": 416, "status": "LIDO", "nota": 5 },
+  { "id": 3, "titulo": "O Hobbit", "autor": "J. R. R. Tolkien", "genero": "Fantasia", "ano": 1937, "paginas": 336, "status": "LIDO", "nota": 4 },
+  { "id": 4, "titulo": "Orgulho e Preconceito", "autor": "Jane Austen", "genero": "Romance", "ano": 1813, "paginas": 424, "status": "LIDO", "nota": 4 },
+  { "id": 5, "titulo": "Drácula", "autor": "Bram Stoker", "genero": "Terror", "ano": 1897, "paginas": 488, "status": "LIDO", "nota": 3 },
+  { "id": 6, "titulo": "Fundação", "autor": "Isaac Asimov", "genero": "Ficção Científica", "ano": 1951, "paginas": 256, "status": "QUERO_LER", "nota": null },
+  { "id": 7, "titulo": "Admirável Mundo Novo", "autor": "Aldous Huxley", "genero": "Distopia", "ano": 1932, "paginas": 312, "status": "QUERO_LER", "nota": null },
+  { "id": 8, "titulo": "A Sociedade do Anel", "autor": "J. R. R. Tolkien", "genero": "Fantasia", "ano": 1954, "paginas": 576, "status": "QUERO_LER", "nota": null }
+]

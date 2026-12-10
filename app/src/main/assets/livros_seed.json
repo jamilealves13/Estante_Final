@@ -1,0 +1,1282 @@
+[
+  {
+    "id": 1,
+    "titulo": "Orgulho e Preconceito",
+    "autor": "Jane Austen",
+    "genero": "Romance",
+    "decada": 1813,
+    "paginas": 424
+  },
+  {
+    "id": 2,
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "genero": "Romance",
+    "decada": 1899,
+    "paginas": 256
+  },
+  {
+    "id": 3,
+    "titulo": "Jane Eyre",
+    "autor": "Charlotte Brontë",
+    "genero": "Romance",
+    "decada": 1847,
+    "paginas": 592
+  },
+  {
+    "id": 4,
+    "titulo": "O Morro dos Ventos Uivantes",
+    "autor": "Emily Brontë",
+    "genero": "Romance",
+    "decada": 1847,
+    "paginas": 416
+  },
+  {
+    "id": 5,
+    "titulo": "Anna Kariênina",
+    "autor": "Liev Tolstói",
+    "genero": "Romance",
+    "decada": 1877,
+    "paginas": 864
+  },
+  {
+    "id": 6,
+    "titulo": "Madame Bovary",
+    "autor": "Gustave Flaubert",
+    "genero": "Romance",
+    "decada": 1857,
+    "paginas": 400
+  },
+  {
+    "id": 7,
+    "titulo": "Persuasão",
+    "autor": "Jane Austen",
+    "genero": "Romance",
+    "decada": 1817,
+    "paginas": 288
+  },
+  {
+    "id": 8,
+    "titulo": "O Amor nos Tempos do Cólera",
+    "autor": "Gabriel García Márquez",
+    "genero": "Romance",
+    "decada": 1985,
+    "paginas": 432
+  },
+  {
+    "id": 9,
+    "titulo": "Senhora",
+    "autor": "José de Alencar",
+    "genero": "Romance",
+    "decada": 1875,
+    "paginas": 240
+  },
+  {
+    "id": 10,
+    "titulo": "Um Dia",
+    "autor": "David Nicholls",
+    "genero": "Romance",
+    "decada": 2009,
+    "paginas": 448
+  },
+  {
+    "id": 11,
+    "titulo": "Duna",
+    "autor": "Frank Herbert",
+    "genero": "Ficção Científica",
+    "decada": 1965,
+    "paginas": 680
+  },
+  {
+    "id": 12,
+    "titulo": "Fundação",
+    "autor": "Isaac Asimov",
+    "genero": "Ficção Científica",
+    "decada": 1951,
+    "paginas": 256
+  },
+  {
+    "id": 13,
+    "titulo": "Eu, Robô",
+    "autor": "Isaac Asimov",
+    "genero": "Ficção Científica",
+    "decada": 1950,
+    "paginas": 320
+  },
+  {
+    "id": 14,
+    "titulo": "Solaris",
+    "autor": "Stanisław Lem",
+    "genero": "Ficção Científica",
+    "decada": 1961,
+    "paginas": 288
+  },
+  {
+    "id": 15,
+    "titulo": "A Máquina do Tempo",
+    "autor": "H. G. Wells",
+    "genero": "Ficção Científica",
+    "decada": 1895,
+    "paginas": 128
+  },
+  {
+    "id": 16,
+    "titulo": "Neuromancer",
+    "autor": "William Gibson",
+    "genero": "Ficção Científica",
+    "decada": 1984,
+    "paginas": 320
+  },
+  {
+    "id": 17,
+    "titulo": "O Guia do Mochileiro das Galáxias",
+    "autor": "Douglas Adams",
+    "genero": "Ficção Científica",
+    "decada": 1979,
+    "paginas": 208
+  },
+  {
+    "id": 18,
+    "titulo": "O Jogo do Exterminador",
+    "autor": "Orson Scott Card",
+    "genero": "Ficção Científica",
+    "decada": 1985,
+    "paginas": 400
+  },
+  {
+    "id": 19,
+    "titulo": "A Mão Esquerda da Escuridão",
+    "autor": "Ursula K. Le Guin",
+    "genero": "Ficção Científica",
+    "decada": 1969,
+    "paginas": 304
+  },
+  {
+    "id": 20,
+    "titulo": "Contato",
+    "autor": "Carl Sagan",
+    "genero": "Ficção Científica",
+    "decada": 1985,
+    "paginas": 432
+  },
+  {
+    "id": 21,
+    "titulo": "Cem Anos de Solidão",
+    "autor": "Gabriel García Márquez",
+    "genero": "Ficção",
+    "decada": 1967,
+    "paginas": 448
+  },
+  {
+    "id": 22,
+    "titulo": "Grande Sertão: Veredas",
+    "autor": "João Guimarães Rosa",
+    "genero": "Ficção",
+    "decada": 1956,
+    "paginas": 608
+  },
+  {
+    "id": 23,
+    "titulo": "O Estrangeiro",
+    "autor": "Albert Camus",
+    "genero": "Ficção",
+    "decada": 1942,
+    "paginas": 128
+  },
+  {
+    "id": 24,
+    "titulo": "A Metamorfose",
+    "autor": "Franz Kafka",
+    "genero": "Ficção",
+    "decada": 1915,
+    "paginas": 96
+  },
+  {
+    "id": 25,
+    "titulo": "Ensaio sobre a Cegueira",
+    "autor": "José Saramago",
+    "genero": "Ficção",
+    "decada": 1995,
+    "paginas": 312
+  },
+  {
+    "id": 26,
+    "titulo": "O Apanhador no Campo de Centeio",
+    "autor": "J. D. Salinger",
+    "genero": "Ficção",
+    "decada": 1951,
+    "paginas": 240
+  },
+  {
+    "id": 27,
+    "titulo": "A Hora da Estrela",
+    "autor": "Clarice Lispector",
+    "genero": "Ficção",
+    "decada": 1977,
+    "paginas": 88
+  },
+  {
+    "id": 28,
+    "titulo": "O Velho e o Mar",
+    "autor": "Ernest Hemingway",
+    "genero": "Ficção",
+    "decada": 1952,
+    "paginas": 128
+  },
+  {
+    "id": 29,
+    "titulo": "Capitães da Areia",
+    "autor": "Jorge Amado",
+    "genero": "Ficção",
+    "decada": 1937,
+    "paginas": 280
+  },
+  {
+    "id": 30,
+    "titulo": "Vidas Secas",
+    "autor": "Graciliano Ramos",
+    "genero": "Ficção",
+    "decada": 1938,
+    "paginas": 176
+  },
+  {
+    "id": 31,
+    "titulo": "Sapiens",
+    "autor": "Yuval Noah Harari",
+    "genero": "Não-ficção",
+    "decada": 2011,
+    "paginas": 464
+  },
+  {
+    "id": 32,
+    "titulo": "Cosmos",
+    "autor": "Carl Sagan",
+    "genero": "Não-ficção",
+    "decada": 1980,
+    "paginas": 520
+  },
+  {
+    "id": 33,
+    "titulo": "O Gene",
+    "autor": "Siddhartha Mukherjee",
+    "genero": "Não-ficção",
+    "decada": 2016,
+    "paginas": 592
+  },
+  {
+    "id": 34,
+    "titulo": "Armas, Germes e Aço",
+    "autor": "Jared Diamond",
+    "genero": "Não-ficção",
+    "decada": 1997,
+    "paginas": 480
+  },
+  {
+    "id": 35,
+    "titulo": "Rápido e Devagar",
+    "autor": "Daniel Kahneman",
+    "genero": "Não-ficção",
+    "decada": 2011,
+    "paginas": 608
+  },
+  {
+    "id": 36,
+    "titulo": "Uma Breve História do Tempo",
+    "autor": "Stephen Hawking",
+    "genero": "Não-ficção",
+    "decada": 1988,
+    "paginas": 256
+  },
+  {
+    "id": 37,
+    "titulo": "O Homem em Busca de Sentido",
+    "autor": "Viktor Frankl",
+    "genero": "Não-ficção",
+    "decada": 1946,
+    "paginas": 184
+  },
+  {
+    "id": 38,
+    "titulo": "Hábitos Atômicos",
+    "autor": "James Clear",
+    "genero": "Não-ficção",
+    "decada": 2018,
+    "paginas": 320
+  },
+  {
+    "id": 39,
+    "titulo": "Casa-Grande & Senzala",
+    "autor": "Gilberto Freyre",
+    "genero": "Não-ficção",
+    "decada": 1933,
+    "paginas": 744
+  },
+  {
+    "id": 40,
+    "titulo": "O Povo Brasileiro",
+    "autor": "Darcy Ribeiro",
+    "genero": "Não-ficção",
+    "decada": 1995,
+    "paginas": 480
+  },
+  {
+    "id": 41,
+    "titulo": "O Hobbit",
+    "autor": "J. R. R. Tolkien",
+    "genero": "Fantasia",
+    "decada": 1937,
+    "paginas": 336
+  },
+  {
+    "id": 42,
+    "titulo": "A Sociedade do Anel",
+    "autor": "J. R. R. Tolkien",
+    "genero": "Fantasia",
+    "decada": 1954,
+    "paginas": 576
+  },
+  {
+    "id": 43,
+    "titulo": "A Guerra dos Tronos",
+    "autor": "George R. R. Martin",
+    "genero": "Fantasia",
+    "decada": 1996,
+    "paginas": 592
+  },
+  {
+    "id": 44,
+    "titulo": "O Nome do Vento",
+    "autor": "Patrick Rothfuss",
+    "genero": "Fantasia",
+    "decada": 2007,
+    "paginas": 656
+  },
+  {
+    "id": 45,
+    "titulo": "Harry Potter e a Pedra Filosofal",
+    "autor": "J. K. Rowling",
+    "genero": "Fantasia",
+    "decada": 1997,
+    "paginas": 223
+  },
+  {
+    "id": 46,
+    "titulo": "O Leão, a Feiticeira e o Guarda-Roupa",
+    "autor": "C. S. Lewis",
+    "genero": "Fantasia",
+    "decada": 1950,
+    "paginas": 208
+  },
+  {
+    "id": 47,
+    "titulo": "O Império Final",
+    "autor": "Brandon Sanderson",
+    "genero": "Fantasia",
+    "decada": 2006,
+    "paginas": 544
+  },
+  {
+    "id": 48,
+    "titulo": "Um Feiticeiro de Terramar",
+    "autor": "Ursula K. Le Guin",
+    "genero": "Fantasia",
+    "decada": 1968,
+    "paginas": 208
+  },
+  {
+    "id": 49,
+    "titulo": "Deuses Americanos",
+    "autor": "Neil Gaiman",
+    "genero": "Fantasia",
+    "decada": 2001,
+    "paginas": 592
+  },
+  {
+    "id": 50,
+    "titulo": "O Oceano no Fim do Caminho",
+    "autor": "Neil Gaiman",
+    "genero": "Fantasia",
+    "decada": 2013,
+    "paginas": 208
+  },
+  {
+    "id": 51,
+    "titulo": "A Ilha do Tesouro",
+    "autor": "Robert Louis Stevenson",
+    "genero": "Aventura",
+    "decada": 1883,
+    "paginas": 288
+  },
+  {
+    "id": 52,
+    "titulo": "Os Três Mosqueteiros",
+    "autor": "Alexandre Dumas",
+    "genero": "Aventura",
+    "decada": 1844,
+    "paginas": 640
+  },
+  {
+    "id": 53,
+    "titulo": "O Conde de Monte Cristo",
+    "autor": "Alexandre Dumas",
+    "genero": "Aventura",
+    "decada": 1844,
+    "paginas": 1488
+  },
+  {
+    "id": 54,
+    "titulo": "Vinte Mil Léguas Submarinas",
+    "autor": "Júlio Verne",
+    "genero": "Aventura",
+    "decada": 1870,
+    "paginas": 432
+  },
+  {
+    "id": 55,
+    "titulo": "A Volta ao Mundo em 80 Dias",
+    "autor": "Júlio Verne",
+    "genero": "Aventura",
+    "decada": 1872,
+    "paginas": 288
+  },
+  {
+    "id": 56,
+    "titulo": "Robinson Crusoé",
+    "autor": "Daniel Defoe",
+    "genero": "Aventura",
+    "decada": 1719,
+    "paginas": 320
+  },
+  {
+    "id": 57,
+    "titulo": "Moby Dick",
+    "autor": "Herman Melville",
+    "genero": "Aventura",
+    "decada": 1851,
+    "paginas": 624
+  },
+  {
+    "id": 58,
+    "titulo": "As Minas do Rei Salomão",
+    "autor": "H. Rider Haggard",
+    "genero": "Aventura",
+    "decada": 1885,
+    "paginas": 304
+  },
+  {
+    "id": 59,
+    "titulo": "O Guarani",
+    "autor": "José de Alencar",
+    "genero": "Aventura",
+    "decada": 1857,
+    "paginas": 352
+  },
+  {
+    "id": 60,
+    "titulo": "Viagem ao Centro da Terra",
+    "autor": "Júlio Verne",
+    "genero": "Aventura",
+    "decada": 1864,
+    "paginas": 288
+  },
+  {
+    "id": 61,
+    "titulo": "Drácula",
+    "autor": "Bram Stoker",
+    "genero": "Terror",
+    "decada": 1897,
+    "paginas": 488
+  },
+  {
+    "id": 62,
+    "titulo": "Frankenstein",
+    "autor": "Mary Shelley",
+    "genero": "Terror",
+    "decada": 1818,
+    "paginas": 280
+  },
+  {
+    "id": 63,
+    "titulo": "O Iluminado",
+    "autor": "Stephen King",
+    "genero": "Terror",
+    "decada": 1977,
+    "paginas": 464
+  },
+  {
+    "id": 64,
+    "titulo": "It: A Coisa",
+    "autor": "Stephen King",
+    "genero": "Terror",
+    "decada": 1986,
+    "paginas": 1104
+  },
+  {
+    "id": 65,
+    "titulo": "O Exorcista",
+    "autor": "William Peter Blatty",
+    "genero": "Terror",
+    "decada": 1971,
+    "paginas": 400
+  },
+  {
+    "id": 66,
+    "titulo": "A Assombração da Casa da Colina",
+    "autor": "Shirley Jackson",
+    "genero": "Terror",
+    "decada": 1959,
+    "paginas": 256
+  },
+  {
+    "id": 67,
+    "titulo": "O Médico e o Monstro",
+    "autor": "Robert Louis Stevenson",
+    "genero": "Terror",
+    "decada": 1886,
+    "paginas": 128
+  },
+  {
+    "id": 68,
+    "titulo": "Carrie, a Estranha",
+    "autor": "Stephen King",
+    "genero": "Terror",
+    "decada": 1974,
+    "paginas": 272
+  },
+  {
+    "id": 69,
+    "titulo": "Cemitério Maldito",
+    "autor": "Stephen King",
+    "genero": "Terror",
+    "decada": 1983,
+    "paginas": 400
+  },
+  {
+    "id": 70,
+    "titulo": "O Bebê de Rosemary",
+    "autor": "Ira Levin",
+    "genero": "Terror",
+    "decada": 1967,
+    "paginas": 272
+  },
+  {
+    "id": 71,
+    "titulo": "Meditações",
+    "autor": "Marco Aurélio",
+    "genero": "Filosofia",
+    "decada": 180,
+    "paginas": 256
+  },
+  {
+    "id": 72,
+    "titulo": "A República",
+    "autor": "Platão",
+    "genero": "Filosofia",
+    "decada": -375,
+    "paginas": 400
+  },
+  {
+    "id": 73,
+    "titulo": "O Príncipe",
+    "autor": "Nicolau Maquiavel",
+    "genero": "Filosofia",
+    "decada": 1532,
+    "paginas": 128
+  },
+  {
+    "id": 74,
+    "titulo": "Assim Falou Zaratustra",
+    "autor": "Friedrich Nietzsche",
+    "genero": "Filosofia",
+    "decada": 1883,
+    "paginas": 352
+  },
+  {
+    "id": 75,
+    "titulo": "Crítica da Razão Pura",
+    "autor": "Immanuel Kant",
+    "genero": "Filosofia",
+    "decada": 1781,
+    "paginas": 856
+  },
+  {
+    "id": 76,
+    "titulo": "Ética a Nicômaco",
+    "autor": "Aristóteles",
+    "genero": "Filosofia",
+    "decada": -340,
+    "paginas": 320
+  },
+  {
+    "id": 77,
+    "titulo": "O Mundo de Sofia",
+    "autor": "Jostein Gaarder",
+    "genero": "Filosofia",
+    "decada": 1991,
+    "paginas": 560
+  },
+  {
+    "id": 78,
+    "titulo": "A Arte da Guerra",
+    "autor": "Sun Tzu",
+    "genero": "Filosofia",
+    "decada": -500,
+    "paginas": 112
+  },
+  {
+    "id": 79,
+    "titulo": "O Mito de Sísifo",
+    "autor": "Albert Camus",
+    "genero": "Filosofia",
+    "decada": 1942,
+    "paginas": 160
+  },
+  {
+    "id": 80,
+    "titulo": "Discurso do Método",
+    "autor": "René Descartes",
+    "genero": "Filosofia",
+    "decada": 1637,
+    "paginas": 128
+  },
+  {
+    "id": 81,
+    "titulo": "Felicidade Clandestina",
+    "autor": "Clarice Lispector",
+    "genero": "Contos",
+    "decada": 1971,
+    "paginas": 128
+  },
+  {
+    "id": 82,
+    "titulo": "Laços de Família",
+    "autor": "Clarice Lispector",
+    "genero": "Contos",
+    "decada": 1960,
+    "paginas": 160
+  },
+  {
+    "id": 83,
+    "titulo": "Sagarana",
+    "autor": "João Guimarães Rosa",
+    "genero": "Contos",
+    "decada": 1946,
+    "paginas": 400
+  },
+  {
+    "id": 84,
+    "titulo": "Histórias Extraordinárias",
+    "autor": "Edgar Allan Poe",
+    "genero": "Contos",
+    "decada": 1840,
+    "paginas": 640
+  },
+  {
+    "id": 85,
+    "titulo": "Ficções",
+    "autor": "Jorge Luis Borges",
+    "genero": "Contos",
+    "decada": 1944,
+    "paginas": 176
+  },
+  {
+    "id": 86,
+    "titulo": "O Aleph",
+    "autor": "Jorge Luis Borges",
+    "genero": "Contos",
+    "decada": 1949,
+    "paginas": 208
+  },
+  {
+    "id": 87,
+    "titulo": "Dublinenses",
+    "autor": "James Joyce",
+    "genero": "Contos",
+    "decada": 1914,
+    "paginas": 224
+  },
+  {
+    "id": 88,
+    "titulo": "Morangos Mofados",
+    "autor": "Caio Fernando Abreu",
+    "genero": "Contos",
+    "decada": 1982,
+    "paginas": 176
+  },
+  {
+    "id": 89,
+    "titulo": "Bestiário",
+    "autor": "Julio Cortázar",
+    "genero": "Contos",
+    "decada": 1951,
+    "paginas": 160
+  },
+  {
+    "id": 90,
+    "titulo": "Papéis Avulsos",
+    "autor": "Machado de Assis",
+    "genero": "Contos",
+    "decada": 1882,
+    "paginas": 240
+  },
+  {
+    "id": 91,
+    "titulo": "O Pequeno Príncipe",
+    "autor": "Antoine de Saint-Exupéry",
+    "genero": "Infantojuvenil",
+    "decada": 1943,
+    "paginas": 96
+  },
+  {
+    "id": 92,
+    "titulo": "Alice no País das Maravilhas",
+    "autor": "Lewis Carroll",
+    "genero": "Infantojuvenil",
+    "decada": 1865,
+    "paginas": 192
+  },
+  {
+    "id": 93,
+    "titulo": "O Menino do Pijama Listrado",
+    "autor": "John Boyne",
+    "genero": "Infantojuvenil",
+    "decada": 2006,
+    "paginas": 192
+  },
+  {
+    "id": 94,
+    "titulo": "Matilda",
+    "autor": "Roald Dahl",
+    "genero": "Infantojuvenil",
+    "decada": 1988,
+    "paginas": 240
+  },
+  {
+    "id": 95,
+    "titulo": "A Fantástica Fábrica de Chocolate",
+    "autor": "Roald Dahl",
+    "genero": "Infantojuvenil",
+    "decada": 1964,
+    "paginas": 192
+  },
+  {
+    "id": 96,
+    "titulo": "Marcelo, Marmelo, Martelo",
+    "autor": "Ruth Rocha",
+    "genero": "Infantojuvenil",
+    "decada": 1976,
+    "paginas": 64
+  },
+  {
+    "id": 97,
+    "titulo": "O Menino Maluquinho",
+    "autor": "Ziraldo",
+    "genero": "Infantojuvenil",
+    "decada": 1980,
+    "paginas": 112
+  },
+  {
+    "id": 98,
+    "titulo": "Percy Jackson e o Ladrão de Raios",
+    "autor": "Rick Riordan",
+    "genero": "Infantojuvenil",
+    "decada": 2005,
+    "paginas": 400
+  },
+  {
+    "id": 99,
+    "titulo": "Coraline",
+    "autor": "Neil Gaiman",
+    "genero": "Infantojuvenil",
+    "decada": 2002,
+    "paginas": 160
+  },
+  {
+    "id": 100,
+    "titulo": "Reinações de Narizinho",
+    "autor": "Monteiro Lobato",
+    "genero": "Infantojuvenil",
+    "decada": 1931,
+    "paginas": 232
+  },
+  {
+    "id": 101,
+    "titulo": "Hamlet",
+    "autor": "William Shakespeare",
+    "genero": "Drama",
+    "decada": 1603,
+    "paginas": 160
+  },
+  {
+    "id": 102,
+    "titulo": "Romeu e Julieta",
+    "autor": "William Shakespeare",
+    "genero": "Drama",
+    "decada": 1597,
+    "paginas": 192
+  },
+  {
+    "id": 103,
+    "titulo": "Édipo Rei",
+    "autor": "Sófocles",
+    "genero": "Drama",
+    "decada": -429,
+    "paginas": 112
+  },
+  {
+    "id": 104,
+    "titulo": "Morte e Vida Severina",
+    "autor": "João Cabral de Melo Neto",
+    "genero": "Drama",
+    "decada": 1955,
+    "paginas": 96
+  },
+  {
+    "id": 105,
+    "titulo": "A Casa de Bernarda Alba",
+    "autor": "Federico García Lorca",
+    "genero": "Drama",
+    "decada": 1936,
+    "paginas": 112
+  },
+  {
+    "id": 106,
+    "titulo": "Um Bonde Chamado Desejo",
+    "autor": "Tennessee Williams",
+    "genero": "Drama",
+    "decada": 1947,
+    "paginas": 160
+  },
+  {
+    "id": 107,
+    "titulo": "A Morte do Caixeiro-Viajante",
+    "autor": "Arthur Miller",
+    "genero": "Drama",
+    "decada": 1949,
+    "paginas": 144
+  },
+  {
+    "id": 108,
+    "titulo": "Esperando Godot",
+    "autor": "Samuel Beckett",
+    "genero": "Drama",
+    "decada": 1952,
+    "paginas": 128
+  },
+  {
+    "id": 109,
+    "titulo": "Macbeth",
+    "autor": "William Shakespeare",
+    "genero": "Drama",
+    "decada": 1606,
+    "paginas": 144
+  },
+  {
+    "id": 110,
+    "titulo": "O Auto da Compadecida",
+    "autor": "Ariano Suassuna",
+    "genero": "Drama",
+    "decada": 1955,
+    "paginas": 208
+  },
+  {
+    "id": 111,
+    "titulo": "O Silêncio dos Inocentes",
+    "autor": "Thomas Harris",
+    "genero": "Suspense",
+    "decada": 1988,
+    "paginas": 384
+  },
+  {
+    "id": 112,
+    "titulo": "Garota Exemplar",
+    "autor": "Gillian Flynn",
+    "genero": "Suspense",
+    "decada": 2012,
+    "paginas": 464
+  },
+  {
+    "id": 113,
+    "titulo": "A Garota no Trem",
+    "autor": "Paula Hawkins",
+    "genero": "Suspense",
+    "decada": 2015,
+    "paginas": 378
+  },
+  {
+    "id": 114,
+    "titulo": "Misery",
+    "autor": "Stephen King",
+    "genero": "Suspense",
+    "decada": 1987,
+    "paginas": 368
+  },
+  {
+    "id": 115,
+    "titulo": "Rebecca",
+    "autor": "Daphne du Maurier",
+    "genero": "Suspense",
+    "decada": 1938,
+    "paginas": 448
+  },
+  {
+    "id": 116,
+    "titulo": "O Código Da Vinci",
+    "autor": "Dan Brown",
+    "genero": "Suspense",
+    "decada": 2003,
+    "paginas": 480
+  },
+  {
+    "id": 117,
+    "titulo": "Os Homens que Não Amavam as Mulheres",
+    "autor": "Stieg Larsson",
+    "genero": "Suspense",
+    "decada": 2005,
+    "paginas": 536
+  },
+  {
+    "id": 118,
+    "titulo": "A Paciente Silenciosa",
+    "autor": "Alex Michaelides",
+    "genero": "Suspense",
+    "decada": 2019,
+    "paginas": 336
+  },
+  {
+    "id": 119,
+    "titulo": "Objetos Cortantes",
+    "autor": "Gillian Flynn",
+    "genero": "Suspense",
+    "decada": 2006,
+    "paginas": 256
+  },
+  {
+    "id": 120,
+    "titulo": "Ilha do Medo",
+    "autor": "Dennis Lehane",
+    "genero": "Suspense",
+    "decada": 2003,
+    "paginas": 336
+  },
+  {
+    "id": 121,
+    "titulo": "Os Lusíadas",
+    "autor": "Luís de Camões",
+    "genero": "Poesia",
+    "decada": 1572,
+    "paginas": 400
+  },
+  {
+    "id": 122,
+    "titulo": "Folhas de Relva",
+    "autor": "Walt Whitman",
+    "genero": "Poesia",
+    "decada": 1855,
+    "paginas": 480
+  },
+  {
+    "id": 123,
+    "titulo": "Sentimento do Mundo",
+    "autor": "Carlos Drummond de Andrade",
+    "genero": "Poesia",
+    "decada": 1940,
+    "paginas": 96
+  },
+  {
+    "id": 124,
+    "titulo": "Mensagem",
+    "autor": "Fernando Pessoa",
+    "genero": "Poesia",
+    "decada": 1934,
+    "paginas": 96
+  },
+  {
+    "id": 125,
+    "titulo": "Poemas, Sonetos e Baladas",
+    "autor": "Vinicius de Moraes",
+    "genero": "Poesia",
+    "decada": 1946,
+    "paginas": 128
+  },
+  {
+    "id": 126,
+    "titulo": "As Flores do Mal",
+    "autor": "Charles Baudelaire",
+    "genero": "Poesia",
+    "decada": 1857,
+    "paginas": 320
+  },
+  {
+    "id": 127,
+    "titulo": "Libertinagem",
+    "autor": "Manuel Bandeira",
+    "genero": "Poesia",
+    "decada": 1930,
+    "paginas": 96
+  },
+  {
+    "id": 128,
+    "titulo": "Romanceiro da Inconfidência",
+    "autor": "Cecília Meireles",
+    "genero": "Poesia",
+    "decada": 1953,
+    "paginas": 176
+  },
+  {
+    "id": 129,
+    "titulo": "Ariel",
+    "autor": "Sylvia Plath",
+    "genero": "Poesia",
+    "decada": 1965,
+    "paginas": 80
+  },
+  {
+    "id": 130,
+    "titulo": "A Rosa do Povo",
+    "autor": "Carlos Drummond de Andrade",
+    "genero": "Poesia",
+    "decada": 1945,
+    "paginas": 192
+  },
+  {
+    "id": 131,
+    "titulo": "O Cão dos Baskervilles",
+    "autor": "Arthur Conan Doyle",
+    "genero": "Policial",
+    "decada": 1902,
+    "paginas": 256
+  },
+  {
+    "id": 132,
+    "titulo": "Assassinato no Expresso do Oriente",
+    "autor": "Agatha Christie",
+    "genero": "Policial",
+    "decada": 1934,
+    "paginas": 256
+  },
+  {
+    "id": 133,
+    "titulo": "E Não Sobrou Nenhum",
+    "autor": "Agatha Christie",
+    "genero": "Policial",
+    "decada": 1939,
+    "paginas": 272
+  },
+  {
+    "id": 134,
+    "titulo": "O Assassinato de Roger Ackroyd",
+    "autor": "Agatha Christie",
+    "genero": "Policial",
+    "decada": 1926,
+    "paginas": 288
+  },
+  {
+    "id": 135,
+    "titulo": "Um Estudo em Vermelho",
+    "autor": "Arthur Conan Doyle",
+    "genero": "Policial",
+    "decada": 1887,
+    "paginas": 176
+  },
+  {
+    "id": 136,
+    "titulo": "O Falcão Maltês",
+    "autor": "Dashiell Hammett",
+    "genero": "Policial",
+    "decada": 1930,
+    "paginas": 224
+  },
+  {
+    "id": 137,
+    "titulo": "O Sono Eterno",
+    "autor": "Raymond Chandler",
+    "genero": "Policial",
+    "decada": 1939,
+    "paginas": 304
+  },
+  {
+    "id": 138,
+    "titulo": "Morte no Nilo",
+    "autor": "Agatha Christie",
+    "genero": "Policial",
+    "decada": 1937,
+    "paginas": 352
+  },
+  {
+    "id": 139,
+    "titulo": "O Nome da Rosa",
+    "autor": "Umberto Eco",
+    "genero": "Policial",
+    "decada": 1980,
+    "paginas": 592
+  },
+  {
+    "id": 140,
+    "titulo": "A Grande Arte",
+    "autor": "Rubem Fonseca",
+    "genero": "Policial",
+    "decada": 1983,
+    "paginas": 288
+  },
+  {
+    "id": 141,
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "genero": "Distopia",
+    "decada": 1949,
+    "paginas": 416
+  },
+  {
+    "id": 142,
+    "titulo": "Admirável Mundo Novo",
+    "autor": "Aldous Huxley",
+    "genero": "Distopia",
+    "decada": 1932,
+    "paginas": 312
+  },
+  {
+    "id": 143,
+    "titulo": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "genero": "Distopia",
+    "decada": 1953,
+    "paginas": 216
+  },
+  {
+    "id": 144,
+    "titulo": "O Conto da Aia",
+    "autor": "Margaret Atwood",
+    "genero": "Distopia",
+    "decada": 1985,
+    "paginas": 368
+  },
+  {
+    "id": 145,
+    "titulo": "A Revolução dos Bichos",
+    "autor": "George Orwell",
+    "genero": "Distopia",
+    "decada": 1945,
+    "paginas": 152
+  },
+  {
+    "id": 146,
+    "titulo": "Laranja Mecânica",
+    "autor": "Anthony Burgess",
+    "genero": "Distopia",
+    "decada": 1962,
+    "paginas": 224
+  },
+  {
+    "id": 147,
+    "titulo": "Jogos Vorazes",
+    "autor": "Suzanne Collins",
+    "genero": "Distopia",
+    "decada": 2008,
+    "paginas": 400
+  },
+  {
+    "id": 148,
+    "titulo": "Não Me Abandone Jamais",
+    "autor": "Kazuo Ishiguro",
+    "genero": "Distopia",
+    "decada": 2005,
+    "paginas": 368
+  },
+  {
+    "id": 149,
+    "titulo": "Nós",
+    "autor": "Ievguêni Zamiátin",
+    "genero": "Distopia",
+    "decada": 1924,
+    "paginas": 224
+  },
+  {
+    "id": 150,
+    "titulo": "Divergente",
+    "autor": "Veronica Roth",
+    "genero": "Distopia",
+    "decada": 2011,
+    "paginas": 496
+  },
+  {
+    "id": 151,
+    "titulo": "O Diário de Anne Frank",
+    "autor": "Anne Frank",
+    "genero": "Memórias",
+    "decada": 1947,
+    "paginas": 352
+  },
+  {
+    "id": 152,
+    "titulo": "Eu Sou Malala",
+    "autor": "Malala Yousafzai",
+    "genero": "Memórias",
+    "decada": 2013,
+    "paginas": 352
+  },
+  {
+    "id": 153,
+    "titulo": "Infância",
+    "autor": "Graciliano Ramos",
+    "genero": "Memórias",
+    "decada": 1945,
+    "paginas": 288
+  },
+  {
+    "id": 154,
+    "titulo": "Memórias do Cárcere",
+    "autor": "Graciliano Ramos",
+    "genero": "Memórias",
+    "decada": 1953,
+    "paginas": 704
+  },
+  {
+    "id": 155,
+    "titulo": "Longa Caminhada até a Liberdade",
+    "autor": "Nelson Mandela",
+    "genero": "Memórias",
+    "decada": 1994,
+    "paginas": 640
+  },
+  {
+    "id": 156,
+    "titulo": "Comer, Rezar, Amar",
+    "autor": "Elizabeth Gilbert",
+    "genero": "Memórias",
+    "decada": 2006,
+    "paginas": 352
+  },
+  {
+    "id": 157,
+    "titulo": "Educada",
+    "autor": "Tara Westover",
+    "genero": "Memórias",
+    "decada": 2018,
+    "paginas": 400
+  },
+  {
+    "id": 158,
+    "titulo": "Persépolis",
+    "autor": "Marjane Satrapi",
+    "genero": "Memórias",
+    "decada": 2000,
+    "paginas": 160
+  },
+  {
+    "id": 159,
+    "titulo": "Sobre a Escrita",
+    "autor": "Stephen King",
+    "genero": "Memórias",
+    "decada": 2000,
+    "paginas": 320
+  },
+  {
+    "id": 160,
+    "titulo": "Minha Formação",
+    "autor": "Joaquim Nabuco",
+    "genero": "Memórias",
+    "decada": 1900,
+    "paginas": 304
+  }
+]

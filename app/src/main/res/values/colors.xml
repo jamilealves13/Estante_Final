@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Só o fundo da janela, que aparece antes do Compose desenhar a primeira tela. -->
+    <color name="fundo_creme">#F0EEE6</color>
+</resources>
